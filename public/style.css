@@ -1,0 +1,15 @@
+@keyframes spin       { to { transform: rotate(360deg); } }
+@keyframes goldPulse  { 0%,100% { box-shadow: 0 0 8px rgba(201,168,76,.3); } 50% { box-shadow: 0 0 18px rgba(201,168,76,.7); } }
+@keyframes slideLeft  { from { opacity:0; transform:translateX(-18px); } to { opacity:1; transform:translateX(0); } }
+@keyframes slideRight { from { opacity:0; transform:translateX(18px);  } to { opacity:1; transform:translateX(0); } }
+@keyframes dotBounce  { 0%,80%,100% { transform:translateY(0); opacity:.5; } 40% { transform:translateY(-8px); opacity:1; } }
+
+.hidden { display: none !important; }
+
+.md h1,.md h2,.md h3 { color:#c9a84c; font-family:'Playfair Display',serif; font-weight:700; margin:.7rem 0 .3rem; font-size:1rem; }
+.md strong { color:#e8e0d0; font-weight:600; }
+.md ul,.md ol { margin:.4rem 0 .4rem 1.2rem; }
+.md li { margin-bottom:.25rem; }
+.md p { margin-bottom:.45rem; }
+.md p:last-child { margin-bottom:0; }
+.md code { background:#1e1e1e; padding:.1em .4em; border-radius:2px; font-size:.82em; color:#c9a84c; }
